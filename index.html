@@ -4,33 +4,58 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>अजय ई-रिक्शा स्पेयर पार्ट्स | गोला बाज़ार, गोरखपुर</title>
-  <meta name="description" content="अजय ई-रिक्शा स्पेयर पार्ट्स - ई-रिक्शा के सभी स्पेयर पार्ट्स के होलसेल विक्रेता, गोला बाज़ार, गोरखपुर।">
+  <meta name="description" content="अजय ई-रिक्शा स्पेयर पार्ट्स - ई-रिक्शा के सभी स्पेयर पार्ट्स के होलसेल विक्रेता, गोला बाज़ार, गोरखपुर। WhatsApp पर ऑर्डर करें, कैश ऑन डिलीवरी।">
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-    body { font-family: "Noto Sans Devanagari", Arial, sans-serif; color: #222; background: #f4f6f8; line-height: 1.6; }
-    header { background: linear-gradient(135deg, #0b5ed7, #0a3d91); color: #fff; text-align: center; padding: 48px 16px; }
-    header h1 { font-size: 2.2rem; margin-bottom: 8px; }
-    header p { font-size: 1.15rem; }
-    .hero-icon { font-size: 4rem; }
-    .btn { display: inline-block; margin: 14px 6px 0; padding: 12px 24px; background: #ffc107; color: #000; text-decoration: none; font-weight: bold; border-radius: 6px; }
+    body { font-family: "Noto Sans Devanagari", Arial, sans-serif; color: #222; background: #f4f6f8; line-height: 1.6; padding-bottom: 80px; }
+    header { background: linear-gradient(135deg, #0b5ed7, #0a3d91); color: #fff; text-align: center; padding: 40px 16px; }
+    header h1 { font-size: 2rem; margin-bottom: 8px; }
+    header p { font-size: 1.1rem; }
+    .hero-icon { font-size: 3.5rem; }
+    .btn { display: inline-block; margin: 12px 6px 0; padding: 12px 22px; background: #ffc107; color: #000; text-decoration: none; font-weight: bold; border-radius: 6px; border: 0; font-size: 1rem; cursor: pointer; }
     .btn.green { background: #25d366; color: #fff; }
     nav { background: #fff; text-align: center; padding: 10px; position: sticky; top: 0; box-shadow: 0 2px 4px rgba(0,0,0,.1); z-index: 10; }
-    nav a { margin: 0 10px; color: #0b5ed7; text-decoration: none; font-weight: bold; }
-    section { max-width: 1000px; margin: 28px auto; padding: 0 16px; }
+    nav a { margin: 0 8px; color: #0b5ed7; text-decoration: none; font-weight: bold; }
+    section { max-width: 1000px; margin: 26px auto; padding: 0 16px; }
     h2 { color: #0b5ed7; margin-bottom: 14px; border-bottom: 3px solid #ffc107; display: inline-block; }
     .card { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,.1); }
+    .cod { background: #e8f7ee; border: 1px solid #25d366; padding: 10px 14px; border-radius: 8px; margin-bottom: 14px; font-weight: bold; }
+
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
-    .part { background: #fff; border-radius: 8px; padding: 18px; text-align: center; box-shadow: 0 2px 6px rgba(0,0,0,.1); transition: transform .2s; }
-    .part:hover { transform: translateY(-4px); }
-    .part .icon { font-size: 2.4rem; }
-    .part h3 { font-size: 1.05rem; margin: 8px 0 4px; color: #0a3d91; }
-    .part p { font-size: .88rem; color: #555; }
-    .why li { margin-bottom: 6px; }
-    ul { padding-left: 20px; }
-    iframe { width: 100%; height: 350px; border: 0; border-radius: 8px; }
+    .cat { background: #fff; border-radius: 8px; padding: 18px; text-align: center; box-shadow: 0 2px 6px rgba(0,0,0,.1); cursor: pointer; transition: transform .2s; border: 2px solid transparent; }
+    .cat:hover { transform: translateY(-4px); }
+    .cat.active { border-color: #0b5ed7; }
+    .cat .icon { font-size: 2.4rem; }
+    .cat h3 { font-size: 1.05rem; margin: 8px 0 4px; color: #0a3d91; }
+    .cat p { font-size: .85rem; color: #555; }
+    .cat .tap { font-size: .8rem; color: #0b5ed7; margin-top: 6px; font-weight: bold; }
+
+    #partsPanel { margin-top: 18px; display: none; }
+    #partsPanel h3 { color: #0a3d91; margin-bottom: 10px; }
+    .item { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 0; border-bottom: 1px solid #eee; }
+    .item:last-child { border-bottom: 0; }
+    .item .name { flex: 1 1 180px; font-weight: bold; }
+    .item .price { min-width: 90px; color: #0a7a2f; font-weight: bold; }
+    .qty { display: flex; align-items: center; gap: 6px; }
+    .qty button { width: 34px; height: 34px; border: 1px solid #0b5ed7; background: #fff; color: #0b5ed7; font-size: 1.2rem; border-radius: 6px; cursor: pointer; }
+    .qty input { width: 52px; height: 34px; text-align: center; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem; }
+    .add { background: #0b5ed7; color: #fff; border: 0; padding: 9px 14px; border-radius: 6px; cursor: pointer; font-weight: bold; }
+    .close { float: right; background: #eee; border: 0; padding: 6px 12px; border-radius: 6px; cursor: pointer; }
+
+    #cartBox table { width: 100%; border-collapse: collapse; margin-bottom: 10px; }
+    #cartBox th, #cartBox td { text-align: left; padding: 8px 4px; border-bottom: 1px solid #eee; font-size: .95rem; }
+    .rm { background: #fdecea; color: #c62828; border: 0; padding: 4px 10px; border-radius: 6px; cursor: pointer; }
+    .total { font-size: 1.15rem; font-weight: bold; margin: 10px 0; }
+    .form input, .form textarea { width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem; font-family: inherit; }
+    .empty { color: #777; }
+
+    iframe { width: 100%; height: 330px; border: 0; border-radius: 8px; }
     footer { background: #222; color: #ccc; text-align: center; padding: 16px; margin-top: 32px; font-size: .9rem; }
-    .float-call { position: fixed; right: 16px; bottom: 16px; background: #25d366; color: #fff; padding: 14px 18px; border-radius: 50px; text-decoration: none; font-weight: bold; box-shadow: 0 3px 8px rgba(0,0,0,.3); }
+    .float-bar { position: fixed; left: 0; right: 0; bottom: 0; background: #fff; box-shadow: 0 -2px 8px rgba(0,0,0,.2); display: flex; gap: 8px; padding: 8px 12px; z-index: 20; }
+    .float-bar a { flex: 1; text-align: center; padding: 12px 6px; border-radius: 6px; color: #fff; text-decoration: none; font-weight: bold; }
+    .fb-call { background: #0b5ed7; }
+    .fb-cart { background: #ff6f00; }
   </style>
 </head>
 <body>
@@ -46,48 +71,33 @@
   <nav>
     <a href="#about">हमारे बारे में</a>
     <a href="#parts">पार्ट्स</a>
-    <a href="#why">क्यों चुनें</a>
+    <a href="#cart">मेरा कार्ट</a>
     <a href="#contact">संपर्क</a>
   </nav>
 
   <section id="about">
     <h2>हमारे बारे में</h2>
     <div class="card">
-      <p>प्रो० अजय कुमार की यह नई दुकान गोला बाज़ार, गोरखपुर में ई-रिक्शा के हर तरह के स्पेयर पार्ट्स थोक भाव में उपलब्ध कराती है। मैकेनिक, दुकानदार और ई-रिक्शा मालिक, सभी के लिए सही दाम पर भरोसेमंद सामान यहाँ मिलता है।</p>
+      <p>प्रो० अजय कुमार की यह नई दुकान गोला बाज़ार, गोरखपुर में ई-रिक्शा के हर तरह के स्पेयर पार्ट्स थोक भाव में उपलब्ध कराती है। मैकेनिक, दुकानदार और ई-रिक्शा मालिक, सभी के लिए सही दाम पर भरोसेमंद सामान।</p>
     </div>
   </section>
 
   <section id="parts">
     <h2>हमारे पास मिलने वाले पार्ट्स</h2>
-    <div class="grid">
-      <div class="part"><div class="icon">🔋</div><h3>बैटरी और चार्जर</h3><p>ई-रिक्शा बैटरी, चार्जर, बैटरी कनेक्टर</p></div>
-      <div class="part"><div class="icon">⚙️</div><h3>मोटर और कंट्रोलर</h3><p>हब मोटर, मोटर कंट्रोलर, मोटर के पार्ट्स</p></div>
-      <div class="part"><div class="icon">🔄</div><h3>डिफरेंशियल और गियर</h3><p>डिफरेंशियल असेंबली, गियर सेट, क्राउन व्हील</p></div>
-      <div class="part"><div class="icon">🛞</div><h3>टायर और ट्यूब</h3><p>आगे-पीछे के टायर, ट्यूब, रिम</p></div>
-      <div class="part"><div class="icon">🔩</div><h3>एक्सल और बेयरिंग</h3><p>पीछे का एक्सल, बेयरिंग, बुश</p></div>
-      <div class="part"><div class="icon">🛑</div><h3>ब्रेक सिस्टम</h3><p>ब्रेक शू, ब्रेक ड्रम, ब्रेक वायर, ब्रेक लीवर</p></div>
-      <div class="part"><div class="icon">🪂</div><h3>सस्पेंशन और शॉकर</h3><p>शॉक एब्ज़ॉर्बर, लीफ स्प्रिंग, फोर्क</p></div>
-      <div class="part"><div class="icon">🎛️</div><h3>एक्सीलरेटर और स्विच</h3><p>एक्सीलरेटर, थ्रॉटल, की स्विच, हॉर्न स्विच</p></div>
-      <div class="part"><div class="icon">💡</div><h3>लाइट और इंडिकेटर</h3><p>हेडलाइट, टेल लाइट, इंडिकेटर, हॉर्न</p></div>
-      <div class="part"><div class="icon">🔌</div><h3>वायरिंग और फ्यूज़</h3><p>वायरिंग हार्नेस, फ्यूज़, रिले, कनेक्टर</p></div>
-      <div class="part"><div class="icon">🪟</div><h3>बॉडी पार्ट्स</h3><p>विंडशील्ड, सीट, मडगार्ड, शीशे, पैनल</p></div>
-      <div class="part"><div class="icon">🕹️</div><h3>हैंडल और स्टीयरिंग</h3><p>हैंडल बार, स्टीयरिंग सेट, ग्रिप</p></div>
-      <div class="part"><div class="icon">⛓️</div><h3>चेन और कपलिंग</h3><p>चेन, स्प्रोकेट, कपलिंग</p></div>
-      <div class="part"><div class="icon">🛢️</div><h3>ग्रीस और ऑयल</h3><p>ग्रीस, गियर ऑयल, मेंटेनेंस सामान</p></div>
+    <div class="cod">💵 ऑर्डर WhatsApp पर, भुगतान कैश ऑन डिलीवरी</div>
+    <p style="margin-bottom:12px;">किसी भी कैटेगरी पर दबाइए, उसके सारे पार्ट्स खुल जाएँगे।</p>
+    <div class="grid" id="catGrid"></div>
+
+    <div class="card" id="partsPanel">
+      <button class="close" onclick="closePanel()">✖ बंद करें</button>
+      <h3 id="panelTitle"></h3>
+      <div id="partsList"></div>
     </div>
-    <p style="margin-top:14px;"><em>किसी दूसरे पार्ट की ज़रूरत हो तो फ़ोन करके पूछ लें, हम मँगवा देंगे।</em></p>
   </section>
 
-  <section id="why">
-    <h2>हमें क्यों चुनें</h2>
-    <div class="card">
-      <ul class="why">
-        <li>✅ ई-रिक्शा के लगभग सभी पार्ट्स एक ही जगह</li>
-        <li>✅ थोक (होल सेल) में सही रेट</li>
-        <li>✅ दुकानदारों और मैकेनिकों के लिए खास भाव</li>
-        <li>✅ गोला बाज़ार में आसान लोकेशन, मुख्य रोड पर</li>
-      </ul>
-    </div>
+  <section id="cart">
+    <h2>मेरा कार्ट</h2>
+    <div class="card" id="cartBox"></div>
   </section>
 
   <section id="contact">
@@ -113,7 +123,230 @@
     © 2026 अजय ई-रिक्शा स्पेयर पार्ट्स | गोला बाज़ार, गोरखपुर
   </footer>
 
-  <a class="float-call" href="tel:+918545955805">📞 कॉल करें</a>
+  <div class="float-bar">
+    <a class="fb-call" href="tel:+918545955805">📞 कॉल करें</a>
+    <a class="fb-cart" href="#cart">🛒 कार्ट (<span id="cartCount">0</span>)</a>
+  </div>
+
+<script>
+  // यहाँ अपना WhatsApp नंबर लिखें (91 के साथ, बिना + के)
+  const WHATSAPP_NUMBER = "918545955805";
+
+  // पार्ट्स की लिस्ट। हर पार्ट के आगे price: 0 की जगह असली दाम लिखें।
+  // price: 0 होने पर पेज पर "दाम पूछें" दिखेगा।
+  // नया पार्ट जोड़ना हो तो { name: "नाम", price: 0 }, लिखकर जोड़ दें।
+  const CATALOG = [
+    { icon: "🔋", title: "बैटरी और चार्जर", desc: "बैटरी, चार्जर, कनेक्टर", items: [
+      { name: "ई-रिक्शा बैटरी", price: 0 },
+      { name: "बैटरी चार्जर", price: 0 },
+      { name: "बैटरी कनेक्टर", price: 0 },
+      { name: "बैटरी केबल", price: 0 },
+      { name: "बैटरी क्लैंप / टर्मिनल", price: 0 }
+    ]},
+    { icon: "⚙️", title: "मोटर और कंट्रोलर", desc: "मोटर, कंट्रोलर, मोटर पार्ट्स", items: [
+      { name: "हब मोटर", price: 0 },
+      { name: "मोटर कंट्रोलर", price: 0 },
+      { name: "मोटर कार्बन ब्रश", price: 0 },
+      { name: "मोटर कवर", price: 0 },
+      { name: "मोटर बेयरिंग", price: 0 }
+    ]},
+    { icon: "🔄", title: "डिफरेंशियल और गियर", desc: "डिफरेंशियल, गियर सेट", items: [
+      { name: "डिफरेंशियल असेंबली", price: 0 },
+      { name: "गियर सेट", price: 0 },
+      { name: "क्राउन व्हील", price: 0 },
+      { name: "पिनियन गियर", price: 0 },
+      { name: "डिफरेंशियल कवर", price: 0 }
+    ]},
+    { icon: "🛞", title: "टायर और ट्यूब", desc: "टायर, ट्यूब, रिम", items: [
+      { name: "आगे का टायर", price: 0 },
+      { name: "पीछे का टायर", price: 0 },
+      { name: "ट्यूब", price: 0 },
+      { name: "रिम", price: 0 },
+      { name: "फ्लैप", price: 0 }
+    ]},
+    { icon: "🔩", title: "एक्सल और बेयरिंग", desc: "एक्सल, बेयरिंग, बुश", items: [
+      { name: "पीछे का एक्सल", price: 0 },
+      { name: "एक्सल बेयरिंग", price: 0 },
+      { name: "व्हील बेयरिंग", price: 0 },
+      { name: "बुश सेट", price: 0 },
+      { name: "ऑयल सील", price: 0 }
+    ]},
+    { icon: "🛑", title: "ब्रेक सिस्टम", desc: "ब्रेक शू, ड्रम, वायर", items: [
+      { name: "ब्रेक शू", price: 0 },
+      { name: "ब्रेक ड्रम", price: 0 },
+      { name: "ब्रेक वायर", price: 0 },
+      { name: "ब्रेक लीवर", price: 0 },
+      { name: "ब्रेक पैडल", price: 0 }
+    ]},
+    { icon: "🪂", title: "सस्पेंशन और शॉकर", desc: "शॉकर, स्प्रिंग, फोर्क", items: [
+      { name: "आगे का शॉक एब्ज़ॉर्बर", price: 0 },
+      { name: "पीछे का शॉक एब्ज़ॉर्बर", price: 0 },
+      { name: "लीफ स्प्रिंग", price: 0 },
+      { name: "फ्रंट फोर्क", price: 0 }
+    ]},
+    { icon: "🎛️", title: "एक्सीलरेटर और स्विच", desc: "एक्सीलरेटर, की स्विच", items: [
+      { name: "एक्सीलरेटर / थ्रॉटल", price: 0 },
+      { name: "की स्विच", price: 0 },
+      { name: "हॉर्न स्विच", price: 0 },
+      { name: "फॉरवर्ड-रिवर्स स्विच", price: 0 }
+    ]},
+    { icon: "💡", title: "लाइट और इंडिकेटर", desc: "हेडलाइट, टेल लाइट, हॉर्न", items: [
+      { name: "हेडलाइट", price: 0 },
+      { name: "टेल लाइट", price: 0 },
+      { name: "इंडिकेटर", price: 0 },
+      { name: "हॉर्न", price: 0 },
+      { name: "बल्ब / LED", price: 0 }
+    ]},
+    { icon: "🔌", title: "वायरिंग और फ्यूज़", desc: "वायरिंग, फ्यूज़, रिले", items: [
+      { name: "वायरिंग हार्नेस", price: 0 },
+      { name: "फ्यूज़", price: 0 },
+      { name: "रिले", price: 0 },
+      { name: "कनेक्टर सेट", price: 0 },
+      { name: "DC-DC कन्वर्टर", price: 0 }
+    ]},
+    { icon: "🪟", title: "बॉडी पार्ट्स", desc: "विंडशील्ड, सीट, मडगार्ड", items: [
+      { name: "विंडशील्ड", price: 0 },
+      { name: "सीट", price: 0 },
+      { name: "मडगार्ड", price: 0 },
+      { name: "साइड मिरर", price: 0 },
+      { name: "बॉडी पैनल", price: 0 }
+    ]},
+    { icon: "🕹️", title: "हैंडल और स्टीयरिंग", desc: "हैंडल बार, स्टीयरिंग सेट", items: [
+      { name: "हैंडल बार", price: 0 },
+      { name: "स्टीयरिंग सेट", price: 0 },
+      { name: "हैंडल ग्रिप", price: 0 }
+    ]},
+    { icon: "⛓️", title: "चेन और कपलिंग", desc: "चेन, स्प्रोकेट, कपलिंग", items: [
+      { name: "चेन", price: 0 },
+      { name: "स्प्रोकेट", price: 0 },
+      { name: "कपलिंग", price: 0 }
+    ]},
+    { icon: "🛢️", title: "ग्रीस और ऑयल", desc: "ग्रीस, गियर ऑयल", items: [
+      { name: "ग्रीस", price: 0 },
+      { name: "गियर ऑयल", price: 0 },
+      { name: "मेंटेनेंस सामान", price: 0 }
+    ]}
+  ];
+
+  let cart = {};
+
+  function priceText(p) { return p > 0 ? "₹" + p : "दाम पूछें"; }
+
+  const grid = document.getElementById("catGrid");
+  CATALOG.forEach((c, i) => {
+    const d = document.createElement("div");
+    d.className = "cat";
+    d.id = "cat" + i;
+    d.innerHTML = `<div class="icon">${c.icon}</div><h3>${c.title}</h3><p>${c.desc}</p><div class="tap">👆 पार्ट्स देखें</div>`;
+    d.onclick = () => openCat(i);
+    grid.appendChild(d);
+  });
+
+  function openCat(i) {
+    document.querySelectorAll(".cat").forEach(e => e.classList.remove("active"));
+    document.getElementById("cat" + i).classList.add("active");
+    const c = CATALOG[i];
+    document.getElementById("panelTitle").textContent = c.icon + " " + c.title;
+    const list = document.getElementById("partsList");
+    list.innerHTML = "";
+    c.items.forEach((it, j) => {
+      const row = document.createElement("div");
+      row.className = "item";
+      row.innerHTML = `
+        <div class="name">${it.name}</div>
+        <div class="price">${priceText(it.price)}</div>
+        <div class="qty">
+          <button onclick="chg(${i},${j},-1)">−</button>
+          <input type="number" id="q_${i}_${j}" value="1" min="1">
+          <button onclick="chg(${i},${j},1)">+</button>
+        </div>
+        <button class="add" onclick="addToCart(${i},${j})">कार्ट में डालें</button>`;
+      list.appendChild(row);
+    });
+    const panel = document.getElementById("partsPanel");
+    panel.style.display = "block";
+    panel.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function closePanel() {
+    document.getElementById("partsPanel").style.display = "none";
+    document.querySelectorAll(".cat").forEach(e => e.classList.remove("active"));
+  }
+
+  function chg(i, j, d) {
+    const el = document.getElementById(`q_${i}_${j}`);
+    el.value = Math.max(1, (parseInt(el.value) || 1) + d);
+  }
+
+  function addToCart(i, j) {
+    const it = CATALOG[i].items[j];
+    const q = Math.max(1, parseInt(document.getElementById(`q_${i}_${j}`).value) || 1);
+    if (cart[it.name]) cart[it.name].qty += q;
+    else cart[it.name] = { name: it.name, price: it.price, qty: q };
+    renderCart();
+    alert(it.name + " कार्ट में जुड़ गया (" + q + ")");
+  }
+
+  function removeItem(name) { delete cart[name]; renderCart(); }
+
+  function renderCart() {
+    const box = document.getElementById("cartBox");
+    const items = Object.values(cart);
+    document.getElementById("cartCount").textContent = items.reduce((s, x) => s + x.qty, 0);
+    if (!items.length) {
+      box.innerHTML = '<p class="empty">कार्ट खाली है। ऊपर से पार्ट्स चुनिए।</p>';
+      return;
+    }
+    let total = 0, hasUnpriced = false;
+    let rows = items.map(x => {
+      if (x.price > 0) total += x.price * x.qty; else hasUnpriced = true;
+      const line = x.price > 0 ? "₹" + (x.price * x.qty) : "दाम पूछें";
+      return `<tr><td>${x.name}</td><td>${x.qty}</td><td>${line}</td>
+              <td><button class="rm" onclick="removeItem('${x.name.replace(/'/g, "\\'")}')">हटाएँ</button></td></tr>`;
+    }).join("");
+    box.innerHTML = `
+      <table>
+        <tr><th>पार्ट</th><th>मात्रा</th><th>रकम</th><th></th></tr>
+        ${rows}
+      </table>
+      <div class="total">कुल: ₹${total}${hasUnpriced ? " + जिनका दाम पूछना है" : ""}</div>
+      <div class="cod">💵 भुगतान: कैश ऑन डिलीवरी</div>
+      <div class="form">
+        <input type="text" id="cName" placeholder="आपका नाम">
+        <input type="tel" id="cPhone" placeholder="फ़ोन नंबर">
+        <textarea id="cAddr" rows="3" placeholder="डिलीवरी का पूरा पता"></textarea>
+        <button class="btn green" style="width:100%;margin:0;" onclick="sendOrder()">📲 WhatsApp पर ऑर्डर करें</button>
+      </div>`;
+  }
+
+  function sendOrder() {
+    const items = Object.values(cart);
+    if (!items.length) { alert("कार्ट खाली है"); return; }
+    const name = document.getElementById("cName").value.trim();
+    const phone = document.getElementById("cPhone").value.trim();
+    const addr = document.getElementById("cAddr").value.trim();
+    if (!name || !phone || !addr) { alert("कृपया नाम, फ़ोन नंबर और पता भरें"); return; }
+
+    let total = 0, hasUnpriced = false;
+    let msg = "*नया ऑर्डर - अजय ई-रिक्शा स्पेयर पार्ट्स*\n\n";
+    items.forEach((x, n) => {
+      if (x.price > 0) {
+        total += x.price * x.qty;
+        msg += (n + 1) + ". " + x.name + " x " + x.qty + " = ₹" + (x.price * x.qty) + "\n";
+      } else {
+        hasUnpriced = true;
+        msg += (n + 1) + ". " + x.name + " x " + x.qty + " (दाम पूछना है)\n";
+      }
+    });
+    msg += "\n*कुल: ₹" + total + (hasUnpriced ? " + बाकी का दाम" : "") + "*";
+    msg += "\nभुगतान: कैश ऑन डिलीवरी\n\n";
+    msg += "नाम: " + name + "\nफ़ोन: " + phone + "\nपता: " + addr;
+
+    window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg), "_blank");
+  }
+
+  renderCart();
+</script>
 
 </body>
 </html>
